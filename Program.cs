@@ -503,7 +503,7 @@ class Program
         switch (priority)
         {
             case 1:
-                condition = "Critical";
+                condition = "Critical Patient";
                 break;
 
             case 2:
